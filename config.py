@@ -1,4 +1,4 @@
-CATEGORIES = ["程式設計", "數學", "管理", "通識", "其他"]
+CATEGORIES = ["程式設計", "數學", "管理", "通識", "其他", "設計"]
 CONDITIONS = ["全新", "良好", "普通"]
 DEFAULT_CONDITION = "普通"
 UNKNOWN = "未知"
