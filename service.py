@@ -36,7 +36,7 @@ def publish(description, ask_ai):
         condition = config.DEFAULT_CONDITION
 
     book_id = db.add(text, title, category, condition, price)
-    return f"已刊登 {book_id} 號：{title}（{category}，{condition}，{price} 元）。"
+    return f"已刊登 {book_id} 號：{title}（{category}，{condition}，{price} 元）。請於 7 天內與買家面交。"
 
 
 def search(category):
