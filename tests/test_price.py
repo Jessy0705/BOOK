@@ -13,4 +13,4 @@ def temp_db(tmp_path, monkeypatch):
 
 def test_price_too_high():
     message = service.publish("微積分課本，賣 2001 元", ai.fake_ai)
-    assert message == "請寫出 1 到 9999 元的價格。"
+    assert message == "請寫出 1 到 2000 元的價格。"
