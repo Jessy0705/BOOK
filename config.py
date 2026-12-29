@@ -1,0 +1,10 @@
+CATEGORIES = ["程式設計", "數學", "管理", "通識", "其他"]
+CONDITIONS = ["全新", "良好", "普通"]
+DEFAULT_CONDITION = "普通"
+UNKNOWN = "未知"
+ALL = "全部"
+MAX_LENGTH = 200
+MIN_PRICE = 1
+MAX_PRICE = 2000
+MODEL = "openai/gpt-oss-20b"
+DB_FILE = "books.db"
