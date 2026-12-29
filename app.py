@@ -10,6 +10,7 @@ ask_ai = ai.get_ai()
 
 with gr.Blocks(title="二手教科書") as demo:
     gr.Markdown("# 二手教科書刊登")
+    gr.Markdown("使用說明：用一句話刊登二手教科書（寫出書名、書況和價格），也可以查詢未售出的書，或用刊登編號標記已售出。")
 
     with gr.Tab("刊登二手書"):
         description = gr.Textbox(label="刊登內容", placeholder="微積分課本八成新，賣 300 元", lines=3)
